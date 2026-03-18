@@ -1,0 +1,10 @@
+from pydantic import BaseModel
+
+class Tarefa(BaseModel):
+    titulo: str
+    descricao: str
+    concluida: bool = False
+
+class TarefaResponse(Tarefa):
+    id: str
+    
